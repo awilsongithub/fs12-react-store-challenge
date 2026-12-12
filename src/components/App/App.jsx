@@ -30,11 +30,14 @@ function App() {
             {/* TODO: Build the page from your components and product data. */}
             <Header />
 
-            <main className="container py-5">
-                <Search onChange={onChange} />
-                {/* <h1>TechHub</h1> */}
-                {/* TODO: Pass products into ProductGrid and render the catalog. */}
-                <ProductGrid products={products} />
+            <main className="container">
+                <div className="catalogue-frame">
+                    <div className="catalogue-frame-inner">
+                        <Search onChange={onChange} />
+                        {/* TODO: Pass products into ProductGrid and render the catalog. */}
+                        <ProductGrid products={products} />
+                    </div>
+                </div>
             </main>
         </div>
     );

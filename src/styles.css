@@ -1,2 +1,37 @@
-body { margin: 0; color: #102a43; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-button, input { border-radius: .65rem !important; }
+:root {
+    --paper: #efd3ba;
+    --ink: #2a1e16;
+    --oxblood: #7b2d1e;
+    --well: #e8c6a6;
+}
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Old Standard TT", Georgia, serif;
+}
+button, input { border-radius: 0 !important; }
+
+/* Small-caps display type for headings and labels */
+.sc {
+    font-family: "IM Fell English SC", Georgia, serif;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+}
+
+.btn-ink,
+.btn-outline-ink {
+    min-height: 44px;
+    padding: 0 1.1rem;
+    border: 1px solid var(--ink);
+    font-family: "IM Fell English SC", Georgia, serif;
+    font-size: 1.05rem;
+    letter-spacing: 0.08em;
+    cursor: pointer;
+}
+.btn-ink { background: var(--ink); color: var(--paper); }
+.btn-ink:hover { background: var(--oxblood); border-color: var(--oxblood); }
+.btn-outline-ink { background: transparent; color: var(--ink); }
+.btn-outline-ink:hover { background: var(--well); }
+.btn-ink:focus-visible,
+.btn-outline-ink:focus-visible { outline: 2px solid var(--oxblood); outline-offset: 2px; }

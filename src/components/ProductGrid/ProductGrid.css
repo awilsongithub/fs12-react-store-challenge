@@ -1,1 +1,9 @@
 .row { align-items: stretch; }
+.catalog-heading {
+    font-size: 1.6rem;
+    letter-spacing: 0.12em;
+    text-align: center;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px double var(--ink);
+}

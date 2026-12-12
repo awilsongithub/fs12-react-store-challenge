@@ -4,9 +4,11 @@ import ProductCard from "../ProductCard/ProductCard";
 function ProductGrid({ products }) {
     return (
         <section aria-labelledby="catalog-heading">
-            <h2 id="catalog-heading">Product catalog</h2>
+            <h2 id="catalog-heading" className="sc catalog-heading">
+                The Price List
+            </h2>
             {/* TODO: Accept products as a prop and use map() to render ProductCard components. */}
-            <div className="row gx-3 gy-3">
+            <div className="row gx-4 gy-4">
                 {products.map((p) => (
                     <ProductCard product={p} key={p.id} />
                 ))}

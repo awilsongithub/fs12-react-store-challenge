@@ -1,3 +1,69 @@
-.product-card { overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
-.product-card:hover { transform: translateY(-4px); box-shadow: 0 1rem 2rem rgba(16, 42, 67, .12) !important; }
-.product-art { display: grid; place-items: center; min-height: 150px; background: #e6f4f1; font-size: 4rem; }
+/* Double-ruled "case" box, like the old catalogue */
+.product-card {
+    border: 2px solid var(--ink);
+    padding: 4px;
+}
+.product-card-inner {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 0.9rem;
+    border: 1px solid var(--ink);
+}
+.case-no {
+    font-size: 1.2rem;
+}
+.price strong {
+    color: var(--oxblood);
+}
+.product-art {
+    display: grid;
+    place-items: center;
+    height: 220px;
+    background: var(--well);
+    border: 1px solid var(--ink);
+    overflow: hidden;
+}
+.product-art img {
+    display: block;
+    max-width: 90%;
+    max-height: 200px;
+    object-fit: contain;
+    /* Old engraving / sepia print look */
+    filter: grayscale(1) sepia(0.55) contrast(1.15);
+    mix-blend-mode: multiply;
+}
+.product-name {
+    margin: 0.25rem 0 0;
+    font-size: 1.4rem;
+    text-align: center;
+}
+.product-category {
+    margin: -0.4rem 0 0;
+    font-style: italic;
+    text-align: center;
+}
+.product-description {
+    flex-grow: 1;
+    margin: 0;
+    line-height: 1.5;
+    text-align: justify;
+    text-indent: 1.2em;
+}
+.product-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--ink);
+}
+.like-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0 0.7rem;
+    font-family: "Old Standard TT", Georgia, serif;
+    letter-spacing: 0;
+}

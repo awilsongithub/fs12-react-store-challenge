@@ -1,1 +1,12 @@
-.app-shell { min-height: 100vh; background: #f7f9fc; }
+.app-shell { min-height: 100vh; background: var(--paper); padding-bottom: 2rem; }
+
+/* Double-frame look from the old catalogue page */
+.catalogue-frame {
+    border: 3px solid var(--ink);
+    padding: 5px;
+    margin-top: 1.5rem;
+}
+.catalogue-frame-inner {
+    border: 1px solid var(--ink);
+    padding: 1.25rem 1.5rem 1.75rem;
+}
