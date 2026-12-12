@@ -1,9 +1,6 @@
 import "./Header.css";
 
-// Hard-coded for now: replace with real cart state later.
-const cartCount = 3;
-
-function Header() {
+function Header({ cartCount = 0 }) {
     return (
         <header className="site-header">
             <nav className="container py-3 d-flex gap-3 align-items-center justify-content-between">

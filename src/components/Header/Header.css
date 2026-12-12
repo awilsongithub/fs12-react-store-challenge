@@ -1,4 +1,9 @@
+/* Stays pinned to the top while the page scrolls */
 .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--paper);
     border-bottom: 3px double var(--ink);
 }
 .brand {

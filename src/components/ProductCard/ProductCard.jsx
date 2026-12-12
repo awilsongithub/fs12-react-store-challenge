@@ -1,12 +1,14 @@
 import "./ProductCard.css";
 
-function ProductCard({ product }) {
+function ProductCard({ product, onSetFavorite, onAddToCart }) {
     return (
         <article className="col-12 col-md-6 col-lg-4">
             <div className="product-card h-100">
                 <div className="product-card-inner">
                     <div className="d-flex justify-content-between align-items-baseline gap-2">
-                        <span className="sc case-no">Case No. {product.id}.</span>
+                        <span className="sc case-no">
+                            Case No. {product.id}.
+                        </span>
                         <span className="price">
                             Price <strong>${product.price.toFixed(2)}</strong>
                         </span>
@@ -25,6 +27,7 @@ function ProductCard({ product }) {
                             type="button"
                             className="btn-outline-ink like-button"
                             aria-label={`Like ${product.name}, ${product.numLikes} likes`}
+                            onClick={(e) => onSetFavorite(product.id)}
                         >
                             <svg
                                 aria-hidden="true"
@@ -41,7 +44,11 @@ function ProductCard({ product }) {
                             </svg>
                             <span>{product.numLikes}</span>
                         </button>
-                        <button type="button" className="btn-ink">
+                        <button
+                            type="button"
+                            className="btn-ink"
+                            onClick={(e) => onAddToCart(product.id)}
+                        >
                             Add to Order
                         </button>
                     </div>
